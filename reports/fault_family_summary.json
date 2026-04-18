@@ -1,0 +1,17 @@
+{
+  "target": "fault_family",
+  "macro_f1": 0.7839783617210804,
+  "n_train": 343392,
+  "n_test": 85848,
+  "classes": [
+    "airflow",
+    "control",
+    "damper",
+    "fouling",
+    "none",
+    "sensor",
+    "valve"
+  ],
+  "model_path": "/Users/anshul/Documents/GitHub/AC-Models/models/fault_family_clf.joblib",
+  "split_strategy": "per-label-temporal"
+}

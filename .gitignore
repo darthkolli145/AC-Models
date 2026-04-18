@@ -1,0 +1,26 @@
+# Secrets
+.env
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Environments
+.venv/
+.ipynb_checkpoints/
+
+# Data artefacts
+data/raw/
+data/processed/
+*.parquet
+LBNL_FDD_Dataset_FCU/
+
+# Model + report outputs
+models/*.joblib
+reports/figures/*.png
+reports/*.csv
+
+# OS
+.DS_Store
